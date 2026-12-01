@@ -27,7 +27,7 @@
 
 - [x] 환경변수 분리 Env vars: 키 4종(ODSAY, DATA_GO_KR, HOLIDAY, KAKAO)을 `backend/.env`에서 읽음. 저장소에는 빈 값의 `backend/.env.example`만 둠
 - [x] .gitignore: `.env`, `.venv/`, 실행 중 생기는 `rooms.db`·`users.db`를 제외
-- [x] 커밋 이력에 키 없음 No key in history: 11/03에 `backend/.env`가 한 번 커밋됐다가 바로 삭제됨(ODsay 키 1개 포함). 지금은 **다른 키로 교체해서** 쓰고 있음. 예전 키는 ODsay LAB에서 폐기 완료
+- [x] 커밋 이력에 키 없음 No key in history: 11/03에 `backend/.env`가 한 번 커밋됐다가 바로 삭제됨. 그 키는 폐기했고 새 키로 재발급해 `.env`에서만 씀
 
 ## 타 팀원 PC에서 README만으로 실행 / Ran elsewhere using README only
 
